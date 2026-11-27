@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse | Bollywood Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">CINE<span>VERSE</span></h2>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#movies">Movies</a>
+                <a href="#top-rated">Top Rated</a>
+                <a href="#watchlist">Watchlist</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <p class="tagline">YOUR CINEMA, YOUR WORLD</p>
+            <h1 id="hero-title">Discover the magic of Bollywood.</h1>
+            <p id="hero-description">
+                Explore stories, unforgettable performances
+                and the best of Indian cinema.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#movies" class="explore-btn">Explore Movies</a>
+                <button id="hero-watchlist">♡ Add to Watchlist</button>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <section class="search-section">
+            <h2>Find Your Next Favourite</h2>
+
+            <div class="search-box">
+                <input type="text" id="searchInput"
+                    placeholder="Search Bollywood movies...">
+                <button id="searchBtn">Search</button>
+            </div>
+        </section>
+
+        <section class="filter-section">
+            <button class="filter active" data-genre="all">All</button>
+            <button class="filter" data-genre="28">Action</button>
+            <button class="filter" data-genre="35">Comedy</button>
+            <button class="filter" data-genre="10749">Romance</button>
+            <button class="filter" data-genre="53">Thriller</button>
+            <button class="filter" data-genre="18">Drama</button>
+        </section>
+
+        <section id="movies">
+            <div class="section-heading">
+                <h2>Trending Bollywood</h2>
+                <span>Popular picks for you</span>
+            </div>
+            <div class="movie-grid" id="movieGrid"></div>
+        </section>
+
+        <section id="top-rated">
+            <div class="section-heading">
+                <h2>Top Rated Cinema</h2>
+                <span>Stories worth watching</span>
+            </div>
+            <div class="movie-grid" id="topGrid"></div>
+        </section>
+
+        <section id="watchlist">
+            <div class="section-heading">
+                <h2>My Watchlist ♡</h2>
+                <span>Your saved movies</span>
+            </div>
+            <div class="movie-grid" id="watchlistGrid"></div>
+        </section>
+
+    </main>
+
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">✕</button>
+            <img id="modalPoster" src="" alt="Movie poster">
+            <div class="modal-info">
+                <h2 id="modalTitle"></h2>
+                <p id="modalRating"></p>
+                <p id="modalOverview"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h2 class="logo">CINE<span>VERSE</span></h2>
+        <p>Made for movie lovers. Powered by TMDB.</p>
+        <p>This product uses the TMDB API but is not endorsed
+           or certified by TMDB.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
